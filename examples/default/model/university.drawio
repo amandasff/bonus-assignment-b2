@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net" modified="2026-02-13T00:00:00.000Z" agent="draw.io" version="22.0.0" type="device">
+  <diagram name="University Domain" id="university-domain">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Classes (Rectangles) -->
+        <mxCell id="2" value="Person" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="40" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="3" value="Student" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" value="Professor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="5" value="Course" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" value="Department" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="7" value="Building" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="40" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="8" value="Classroom" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="9" value="Assignment" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="10" value="Grade" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="11" value="Enrollment" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Inheritance arrows (empty triangle head) -->
+        <!-- Student extends Person -->
+        <mxCell id="12" style="endArrow=block;endFill=0;endSize=12;" edge="1" source="3" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Professor extends Person -->
+        <mxCell id="13" style="endArrow=block;endFill=0;endSize=12;" edge="1" source="4" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Association arrows (simple arrows with labels) -->
+        <!-- Student enrollsIn Course (N) -->
+        <mxCell id="14" value="enrollsIn (N)" style="endArrow=open;endFill=0;" edge="1" source="3" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Professor teaches Course (N) -->
+        <mxCell id="15" value="teaches (N)" style="endArrow=open;endFill=0;" edge="1" source="4" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Department hasProfessor Professor (N) -->
+        <mxCell id="16" value="hasProfessor (N)" style="endArrow=open;endFill=0;" edge="1" source="6" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Department offersCourse Course (N) -->
+        <mxCell id="17" value="offersCourse (N)" style="endArrow=open;endFill=0;" edge="1" source="6" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Building hasClassroom Classroom (N) -->
+        <mxCell id="18" value="hasClassroom (N)" style="endArrow=open;endFill=0;" edge="1" source="7" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Course heldIn Classroom (1) -->
+        <mxCell id="19" value="heldIn (1)" style="endArrow=open;endFill=0;" edge="1" source="5" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Course hasAssignment Assignment (N) -->
+        <mxCell id="20" value="hasAssignment (N)" style="endArrow=open;endFill=0;" edge="1" source="5" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Student hasGrade Grade (N) -->
+        <mxCell id="21" value="hasGrade (N)" style="endArrow=open;endFill=0;" edge="1" source="3" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Student hasEnrollment Enrollment (N) -->
+        <mxCell id="22" value="hasEnrollment (N)" style="endArrow=open;endFill=0;" edge="1" source="3" target="11" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Enrollment forCourse Course (1) -->
+        <mxCell id="23" value="forCourse (1)" style="endArrow=open;endFill=0;" edge="1" source="11" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Grade forAssignment Assignment (1) -->
+        <mxCell id="24" value="forAssignment (1)" style="endArrow=open;endFill=0;" edge="1" source="10" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

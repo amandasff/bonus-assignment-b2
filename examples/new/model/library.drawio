@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" modified="2026-02-13T00:00:00.000Z" agent="draw.io" version="22.0.0" type="device">
+  <diagram name="Library Domain" id="library-domain">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Classes -->
+        <mxCell id="2" value="LibraryItem" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="3" value="Book" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" value="DVD" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="5" value="Author" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" value="Member" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="40" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="7" value="Loan" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="8" value="Library" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="9" value="Shelf" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="10" value="Reservation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="160" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="11" value="Genre" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="300" width="120" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Inheritance -->
+        <mxCell id="12" style="endArrow=block;endFill=0;endSize=12;" edge="1" source="3" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="13" style="endArrow=block;endFill=0;endSize=12;" edge="1" source="4" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Associations -->
+        <mxCell id="14" value="writtenBy (N)" style="endArrow=open;endFill=0;" edge="1" source="3" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="15" value="hasLoan (N)" style="endArrow=open;endFill=0;" edge="1" source="6" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="16" value="forItem (1)" style="endArrow=open;endFill=0;" edge="1" source="7" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="17" value="hasItem (N)" style="endArrow=open;endFill=0;" edge="1" source="8" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="18" value="hasShelf (N)" style="endArrow=open;endFill=0;" edge="1" source="8" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="19" value="onShelf (1)" style="endArrow=open;endFill=0;" edge="1" source="2" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="20" value="hasReservation (N)" style="endArrow=open;endFill=0;" edge="1" source="6" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="21" value="reservesItem (1)" style="endArrow=open;endFill=0;" edge="1" source="10" target="2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="22" value="hasGenre (N)" style="endArrow=open;endFill=0;" edge="1" source="3" target="11" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="23" value="hasMember (N)" style="endArrow=open;endFill=0;" edge="1" source="8" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
